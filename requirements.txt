@@ -1,0 +1,4 @@
+discord.py>=2.3.2
+curl_cffi>=0.7.0
+pycryptodome>=3.20.0
+python-dotenv>=1.0.0
